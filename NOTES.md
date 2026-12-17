@@ -1,1 +1,1 @@
-Fix: 1.2.0 could not start (missing Windows image library). Sheets mark themselves Printing / Printed / Failed from the RIP.
+1.3.0: all sheets side by side; Saved jobs (one per job, search, delete, remove old copies); queue grouped per send with Reprint all sheets; clear error when artwork is missing.
