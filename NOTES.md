@@ -1,1 +1,1 @@
-Get price button: gang sheet or print & press, priced live by OnePass, with a copy-ready invoice line.
+Claude connector: build, preview and send sheets from chat. Queue pictures now have a gray background so white art shows.
