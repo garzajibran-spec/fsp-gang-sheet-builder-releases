@@ -1,1 +1,1 @@
-Claude connector: build, preview and send sheets from chat. Queue pictures now have a gray background so white art shows.
+Share with other devices in the shop (Settings > Share). One send can never print twice. Checks the sheet against your list before sending. Warns when a sheet is stuck in or comes back to the hot folder. Undo. Uses less film on tall prints.
