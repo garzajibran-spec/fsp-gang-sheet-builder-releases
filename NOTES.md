@@ -1,1 +1,1 @@
-Share with other devices in the shop (Settings > Share). One send can never print twice. Checks the sheet against your list before sending. Warns when a sheet is stuck in or comes back to the hot folder. Undo. Uses less film on tall prints.
+Prints sent from Halftone Studio arrive in the list at their print size.
