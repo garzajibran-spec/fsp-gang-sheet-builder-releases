@@ -1,1 +1,1 @@
-Prints sent from Halftone Studio arrive in the list at their print size.
+Installs for your user, so updates never ask for admin.
