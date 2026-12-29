@@ -1,1 +1,1 @@
-Installs for your user, so updates never ask for admin.
+Store sheets: bring in sheets customers saved on the transfer store. Nothing prints by itself.
