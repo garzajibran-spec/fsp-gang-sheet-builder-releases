@@ -1,1 +1,1 @@
-Store sheets: bring in sheets customers saved on the transfer store. Nothing prints by itself.
+Store sheets with halftones now open here, with their dots made at the exact print size. Resized halftones are marked before you send.
