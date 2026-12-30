@@ -1,1 +1,1 @@
-New Gang Sheet Builder by FSP logo and app icon. Buttons use the FSP red.
+Sheet labels always show the order number, even when the job name has the same characters in it.
