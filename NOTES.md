@@ -1,1 +1,1 @@
-Every sheet now prints a label at both ends with the customer, order number, sheet number, pieces and date, and a dashed cut line at the end. A customer name and order number are needed before a sheet is sent.
+New Gang Sheet Builder by FSP logo and app icon. Buttons use the FSP red.
