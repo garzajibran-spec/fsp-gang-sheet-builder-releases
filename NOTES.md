@@ -1,1 +1,1 @@
-Updates now install while Claude is open. Store sheets with halftones open here, with their dots made at the exact print size.
+Every sheet now prints a label at both ends with the customer, order number, sheet number, pieces and date, and a dashed cut line at the end. A customer name and order number are needed before a sheet is sent.
