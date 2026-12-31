@@ -1,1 +1,1 @@
-Press test pack: one button adds the three 5 x 5 in cards customers press before their real order, with a paper settings card to print.
+Halftones from online store orders print with Halftone Studio's newest dots, and stay up to date by themselves.
