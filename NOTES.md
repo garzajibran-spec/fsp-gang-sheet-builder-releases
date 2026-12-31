@@ -1,1 +1,1 @@
-Halftones from online store orders print with Halftone Studio's newest dots, and stay up to date by themselves.
+Store sheets now show PAID with the order number, or NOT PAID. Printing an unpaid one asks first. Paid sheets come in under the customer's name.
