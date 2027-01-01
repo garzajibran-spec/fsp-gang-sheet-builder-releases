@@ -1,1 +1,1 @@
-Store sheets now show PAID with the order number, or NOT PAID. Printing an unpaid one asks first. Paid sheets come in under the customer's name.
+Every sheet saves itself on its OnePass order, with its picture and art. Sign in to OnePass once, then use Pick order.
