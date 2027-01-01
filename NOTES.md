@@ -1,1 +1,1 @@
-The printer PC warning shows in words right away. Clearer buttons and plain words in the queue.
+Gang sheets made inside OnePass can now be collected by the builder on the printer PC. Off until you turn it on in Settings.
