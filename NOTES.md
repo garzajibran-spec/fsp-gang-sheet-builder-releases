@@ -1,1 +1,1 @@
-Keeps printing OnePass sheets after you close the window, and starts with Windows. Only when that setting is on.
+Sheets are named for the company and the order. Labels count fronts and backs apart.

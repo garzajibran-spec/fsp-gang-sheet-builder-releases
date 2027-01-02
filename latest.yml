@@ -1,8 +1,8 @@
-version: 1.15.2
+version: 1.15.3
 files:
-  - url: FSP-Gang-Sheet-Builder-Setup-1.15.2.exe
-    sha512: RCACcRpT/j2Z584m5x/JsPjQLt3Of66aZ5z3SLWLBAVKQ7CtZKpnOLxeEOxXz0m/Q7J1PQpZ43jFYC6O/bSR7g==
-    size: 130851803
-path: FSP-Gang-Sheet-Builder-Setup-1.15.2.exe
-sha512: RCACcRpT/j2Z584m5x/JsPjQLt3Of66aZ5z3SLWLBAVKQ7CtZKpnOLxeEOxXz0m/Q7J1PQpZ43jFYC6O/bSR7g==
-releaseDate: '2027-01-01T20:53:25.070Z'
+  - url: FSP-Gang-Sheet-Builder-Setup-1.15.3.exe
+    sha512: myl79q9ppIUaCcy1AZqQCsgHKH9aIiVyNUZWWdtVpOtaH/pC299zJ1NZhAr+z8By3KBr1lDKeZUcPaq9J3sR3w==
+    size: 130852579
+path: FSP-Gang-Sheet-Builder-Setup-1.15.3.exe
+sha512: myl79q9ppIUaCcy1AZqQCsgHKH9aIiVyNUZWWdtVpOtaH/pC299zJ1NZhAr+z8By3KBr1lDKeZUcPaq9J3sR3w==
+releaseDate: '2027-01-02T05:17:09.686Z'
